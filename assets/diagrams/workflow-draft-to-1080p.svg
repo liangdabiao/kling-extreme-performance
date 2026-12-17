@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="100%" role="img" aria-label="Kling 4.5 Preview 端到端生产工作流">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#6E6E73"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#FF8C00"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-10%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="250" rx="16" fill="#F5F5F7"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" fill="#1D1D1F">Kling 4.5 Preview 端到端创作与低成本迭代工作流</text>
+  <text x="932" y="34" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#86868B">先 480p Draft 验节奏 · 锁定 draftId 再出 1080p</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#shadow)">
+    <rect x="28" y="60" width="186" height="106" rx="12" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="1"/>
+  </g>
+  <rect x="42" y="74" width="44" height="20" rx="10" fill="#1D1D1F"/>
+  <text x="64" y="88" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#FFFFFF">STEP 1</text>
+  <text x="42" y="114" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#1D1D1F">首帧实图核对</text>
+  <text x="42" y="134" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">核对左右手持物、肤色、</text>
+  <text x="42" y="150" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">人群密度与第 0 秒构图</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="214" y1="113" x2="246" y2="113" stroke="#6E6E73" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#shadow)">
+    <rect x="252" y="60" width="196" height="106" rx="12" fill="#FFFFFF" stroke="#2997FF" stroke-width="1.5"/>
+  </g>
+  <rect x="266" y="74" width="44" height="20" rx="10" fill="#2997FF"/>
+  <text x="288" y="88" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#FFFFFF">STEP 2</text>
+  <text x="266" y="114" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#1D1D1F">4 段式提示词编排</text>
+  <text x="266" y="134" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">去否定词 · 新角色 3 锚点</text>
+  <text x="266" y="150" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">60%+ 近景 · 内嵌音效</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="448" y1="113" x2="480" y2="113" stroke="#6E6E73" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <g filter="url(#shadow)">
+    <rect x="486" y="60" width="204" height="106" rx="12" fill="#FFFFFF" stroke="#FF8C00" stroke-width="1.5"/>
+  </g>
+  <rect x="500" y="74" width="44" height="20" rx="10" fill="#FF8C00"/>
+  <text x="522" y="88" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" font-weight="600" fill="#FFFFFF">STEP 3</text>
+  <text x="500" y="114" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#1D1D1F">480p Draft 草稿验证</text>
+  <text x="500" y="134" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">低成本查 3 件事：有无静帧、</text>
+  <text x="500" y="150" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">轴线是否跳切、音画卡点</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="690" y1="113" x2="722" y2="113" stroke="#6E6E73" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <g filter="url(#shadow)">
+    <rect x="728" y="60" width="204" height="106" rx="12" fill="#1D1D1F"/>
+  </g>
+  <rect x="742" y="74" width="44" height="20" rx="10" fill="#30D158"/>
+  <text x="764" y="88" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" font-weight="700" fill="#1D1D1F">STEP 4</text>
+  <text x="742" y="114" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">锁定升 1080p 成片</text>
+  <text x="742" y="134" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#D2D2D7">回传满意的 draftId</text>
+  <text x="742" y="150" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#D2D2D7">原生 1080p 高清渲染交付</text>
+
+  <!-- Feedback Loop 3 -> 2 -->
+  <path d="M 588 166 L 588 214 L 350 214 L 350 172" fill="none" stroke="#FF8C00" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow-orange)"/>
+  <rect x="382" y="201" width="174" height="24" rx="12" fill="#FFF4E5" stroke="#FF8C00" stroke-width="1"/>
+  <text x="469" y="217" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="600" fill="#C96A00">若出现静帧或糊脸：局部修词重跑</text>
+</svg>

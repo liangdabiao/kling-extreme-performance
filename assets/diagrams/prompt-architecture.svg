@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="100%" role="img" aria-label="Kling 4.5 Preview 四段式提示词架构与时长配比">
+  <defs>
+    <filter id="card-shadow" x="-5%" y="-10%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="310" rx="16" fill="#F5F5F7"/>
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" fill="#1D1D1F">四段式高信噪比提示词架构与实测控时配比</text>
+  <text x="932" y="34" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" fill="#86868B">官方兼容结构 · 正文零否定词 · 时间轴内嵌声效</text>
+
+  <!-- 4 Architecture Blocks -->
+  <g filter="url(#card-shadow)">
+    <rect x="28" y="54" width="212" height="122" rx="12" fill="#FFFFFF" stroke="#E5E5EA"/>
+  </g>
+  <rect x="28" y="54" width="212" height="6" rx="3" fill="#1D1D1F"/>
+  <text x="42" y="84" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#1D1D1F">① 首帧素材绑定</text>
+  <text x="42" y="106" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 锚定第 0 秒画面起点</text>
+  <text x="42" y="124" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 继承主角造型与画风线条</text>
+  <text x="42" y="142" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 声明新角色由文字接管</text>
+  <text x="42" y="160" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 多图时 @图片1 写清职责</text>
+
+  <g filter="url(#card-shadow)">
+    <rect x="258" y="54" width="212" height="122" rx="12" fill="#FFFFFF" stroke="#E5E5EA"/>
+  </g>
+  <rect x="258" y="54" width="212" height="6" rx="3" fill="#2997FF"/>
+  <text x="272" y="84" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#1D1D1F">② 全局设定与空间约束</text>
+  <text x="272" y="106" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 纯正向画风与硬边粒子描写</text>
+  <text x="272" y="124" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 新角色压缩为 3 个强锚点</text>
+  <text x="272" y="142" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 物理参照物固定左右轴线</text>
+  <text x="272" y="160" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 锁定道具数量与形变回弹</text>
+
+  <g filter="url(#card-shadow)">
+    <rect x="488" y="54" width="212" height="122" rx="12" fill="#FFFFFF" stroke="#E5E5EA"/>
+  </g>
+  <rect x="488" y="54" width="212" height="6" rx="3" fill="#FF8C00"/>
+  <text x="502" y="84" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#1D1D1F">③ 时间轴分镜 / 动作链</text>
+  <text x="502" y="106" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 大段主导运镜 + 编号短爆句</text>
+  <text x="502" y="124" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 动作戏 60%+ 贴身近景特写</text>
+  <text x="502" y="142" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 每次反作用力触发下一招</text>
+  <text x="502" y="160" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 关键音效/骤停直接内嵌</text>
+
+  <g filter="url(#card-shadow)">
+    <rect x="718" y="54" width="214" height="122" rx="12" fill="#FFFFFF" stroke="#E5E5EA"/>
+  </g>
+  <rect x="718" y="54" width="214" height="6" rx="3" fill="#30D158"/>
+  <text x="732" y="84" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#1D1D1F">④ 全局声音与硬性开关</text>
+  <text x="732" y="106" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 全局环境底噪与配乐曲线</text>
+  <text x="732" y="124" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 纯动作片优先真实物理拟音</text>
+  <text x="732" y="142" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 对白入「」并留 0.5s 停顿</text>
+  <text x="732" y="160" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#6E6E73">• 文末保留无字幕/无水印开关</text>
+
+  <!-- Bottom Pacing Bar -->
+  <rect x="28" y="198" width="904" height="90" rx="12" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="44" y="222" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#1D1D1F">实测黄金单镜控时红线（防静帧 · 保打击感）</text>
+
+  <rect x="44" y="236" width="276" height="38" rx="8" fill="#FFF4E5"/>
+  <text x="56" y="254" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#C96A00">建立镜 / 大远景 / 抛球过渡：1.0–1.8s</text>
+  <text x="56" y="268" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10" fill="#8A5300">切入即运镜，不写短暂停顿，严防冻成静帧</text>
+
+  <rect x="336" y="236" width="286" height="38" rx="8" fill="#EBF5FF"/>
+  <text x="348" y="254" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#0066CC">核心打击 / 连招 / 喜剧特写：2.0–3.5s</text>
+  <text x="348" y="268" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10" fill="#1D5B99">或 6–13 词短爆句因果链，约 1.5 秒/步</text>
+
+  <rect x="638" y="236" width="278" height="38" rx="8" fill="#EAFBF0"/>
+  <text x="650" y="254" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#1A8A3E">高潮贴脸子弹时间 + 冲击帧：1.0–1.5s</text>
+  <text x="650" y="268" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10" fill="#1E6B36">180° 贴脸环绕 + 2 帧黑白冲击，即停即爆</text>
+</svg>
