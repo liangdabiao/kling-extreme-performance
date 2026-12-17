@@ -211,7 +211,8 @@ kling-extreme-performance/
     ├── 02-narrative-drama-30s.md                # 30s 雨夜便利店叙事（微表情与口型）
     ├── 03-product-commercial-15s.md             # 15s 手工咖啡机产品片（物理机械细节）
     ├── 04-snow-station-clash-45s.md             # 45s 国风 3D 动作《雪驿·铜铃劫》（六字段段块 · 碰撞分级 · 色彩铁律）
-    └── 05-immortal-cat-comedy-45s.md            # 45s 国风 3D 微表情喜剧《洁癖小仙君第一次撸猫》（五层情绪 · 状态时间表）
+    ├── 05-immortal-cat-comedy-45s.md            # 45s 国风 3D 微表情喜剧《洁癖小仙君第一次撸猫》（五层情绪 · 状态时间表）
+    └── 06-wusong-tiger-45s.md                   # 45s 国风 3D 动作喜剧《景阳冈·三碗打虎》（五层虎情绪 · 醉拳终局）
 ```
 
 ---
@@ -239,6 +240,16 @@ git clone https://github.com/liangdabiao/kling-extreme-performance.git .workbudd
 2. [Runware · Kling 4.5 Preview 提示词指南](https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting)
 3. [fal.ai · Kling v4.5 Preview 文档](https://fal.ai/models/kling/v4.5-preview/image-to-video)
 4. 社区创作者实测与项目内《优化参考.md》7 条 45 秒/30 秒长片案例
+
+---
+
+## 致谢与继承
+
+本项目继承并参考了：[liangfeiiiii/feis-kling45-preview-prompt](https://github.com/liangfeiiiii/feis-kling45-preview-prompt)。
+
+同时学习了：**甲木未来派**。
+
+特别致谢 [linux.do](https://linux.do) 社区的支持。
 
 ---
 

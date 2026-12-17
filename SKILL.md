@@ -13,7 +13,7 @@ description: 可灵极端表演（Kling Extreme Performance / kling-extreme-perf
 - 模型边界、四段式架构、15 项检查清单、排错与成本 → `references/model-architecture-and-guide.md`
 - 正向替代词表、运镜词典、冲击/材质/拟音词库 → `references/camera-motion-audio-vocab.md`
 - 7 个实测范例拆解与来源 → `references/sources-and-references.md`
-- 成品范例：`examples/01`（网球手绘 45s）、`examples/02`（雨夜叙事 30s）、`examples/03`（咖啡机 15s）、`examples/04`（动作系统 45s）、`examples/05`（微表情喜剧 45s）
+- 成品范例：`examples/01`（网球手绘 45s）、`examples/02`（雨夜叙事 30s）、`examples/03`（咖啡机 15s）、`examples/04`（动作系统 45s）、`examples/05`（微表情喜剧 45s）、`examples/06`（武松打虎 45s）
 
 ---
 
