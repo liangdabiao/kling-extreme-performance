@@ -25,7 +25,7 @@
    - 要点：正向具体描写替代审美类否定词；参考素材写明职责；台词入 `「」` 并标声线、语速、停顿。
 5. **15 项长视频分镜检查清单（社区重度创作者实测）**
    - 覆盖场景出场、参考职责、空间关系、首帧衔接、镜头数与秒数、焦段与透视、主导运镜、动作时间分配、物理重量、光线、音画同步、微表情、色彩占比、易崩坏部位、否定词合规。
-   - 已融入 `references/model-architecture-and-guide.md`（18 项清单）与 `SKILL.md`（17 项交付自检）。
+   - 已融入 `references/model-architecture-and-guide.md`（19 项清单）与 `SKILL.md`（19 项交付自检）。
 
 ---
 
@@ -49,8 +49,9 @@
 - 演出配方 → `references/director-playbook.md`
 - 架构、清单、排错、成本 → `references/model-architecture-and-guide.md`
 - 词汇与正向替代 → `references/camera-motion-audio-vocab.md`
-- 45s 480p 真机复盘（洗屏时长 / 布幡伪字 / 终镜收账 / 断棒回弹）→ `references/field-report-06-wusong.md`
-- 完整成品范例 → `examples/04-snow-station-clash-45s.md`（动作系统）、`examples/05-immortal-cat-comedy-45s.md`（微表情系统）、`examples/06-wusong-tiger-45s.md`（动作喜剧 · 已真机生成）
+- 45s 480p 真机复盘 01 · 文生（洗屏时长 / 布幡伪字 / 终镜收账 / 断棒回弹）→ `references/field-report-06-wusong.md`
+- 45s 480p 真机复盘 02 · 单首帧（首帧角标继承 / 满屏爆闪 / 球形能量罩 / 场景复制）→ `references/field-report-07-jiangmenshen.md`
+- 完整成品范例 → `examples/04-snow-station-clash-45s.md`（动作系统）、`examples/05-immortal-cat-comedy-45s.md`（微表情系统）、`examples/06-wusong-tiger-45s.md`（文生 · 已真机生成）、`examples/07-wusong-jiangmenshen-45s-firstframe.md`（单首帧 · 已真机生成）
 
 ---
 
