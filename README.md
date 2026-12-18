@@ -16,6 +16,8 @@
 
 ## 先看两条真机成片（480p 样片 · 各 90 灵感值 · 一次出片）
 
+先看效果： https://www.bilibili.com/video/BV14sUhzTEik/?vd_source=86926e418c83af75f6850b5546388a79
+
 两条片子都由本 Skill 写词、在可灵 Kling 4.5 Preview 真机生成，**提示词一字未删**。验收不看"能生成"，看的是：人物不漂、道具不丢、动作不站桩、战损能收回账。
 
 <table>
