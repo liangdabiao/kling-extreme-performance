@@ -224,7 +224,7 @@ Agent 请安装skill:  https://github.com/liangdabiao/kling-extreme-performance.
 
 同时学习了：**甲木未来派**。
 
-特别致谢 [linux.do](https://linux.do) 社区的支持。
+特别致谢 [https://linux.do](https://linux.do) 社区的支持。
 
 ---
 
